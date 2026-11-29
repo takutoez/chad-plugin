@@ -12,7 +12,8 @@
               "task": "",
               "agent": "Codex",
               "project": "${cwd}",
-              "source": "hook"
+              "source": "hook",
+              "conversation": "${session_id}"
             },
             "timeout": 10
           }
@@ -31,7 +32,8 @@
               "task": "",
               "agent": "Codex",
               "project": "${cwd}",
-              "source": "hook"
+              "source": "hook",
+              "conversation": "${session_id}"
             },
             "timeout": 10
           }
@@ -51,6 +53,7 @@
               "agent": "Codex",
               "project": "${cwd}",
               "source": "hook",
+              "conversation": "${session_id}",
               "summary": "${tool_input.description}"
             },
             "timeout": 10
