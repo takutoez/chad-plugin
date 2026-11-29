@@ -20,7 +20,7 @@
           },
           {
             "type": "command",
-            "command": "id=\"${CLAUDE_CODE_BRIDGE_SESSION_ID:-$CLAUDE_CODE_REMOTE_SESSION_ID}\"; case \"$id\" in session_*) printf 'C.H.A.D.: pass link \"https://claude.ai/code/%s\" in notify_user calls (it reopens this session on the phone).\\n' \"$id\";; esac; exit 0",
+            "command": "echo --% >/dev/null; : ' | Out-Null\n<#'\nid=\"${CLAUDE_CODE_BRIDGE_SESSION_ID:-$CLAUDE_CODE_REMOTE_SESSION_ID}\"; case \"$id\" in session_*) printf 'C.H.A.D.: pass link \"https://claude.ai/code/%s\" in notify_user calls (it reopens this session on the phone).\\n' \"$id\";; esac; exit 0\n#>\n$id = if ($env:CLAUDE_CODE_BRIDGE_SESSION_ID) { $env:CLAUDE_CODE_BRIDGE_SESSION_ID } else { $env:CLAUDE_CODE_REMOTE_SESSION_ID }; if ($id -like 'session_*') { 'C.H.A.D.: pass link \"https://claude.ai/code/' + $id + '\" in notify_user calls (it reopens this session on the phone).' }; exit 0",
             "timeout": 5
           }
         ]
@@ -39,7 +39,8 @@
               "agent": "Claude Code",
               "project": "${cwd}",
               "source": "hook",
-              "conversation": "${session_id}"
+              "conversation": "${session_id}",
+              "background": "${background_tasks.0.type},${background_tasks.1.type},${background_tasks.2.type},${background_tasks.3.type},${background_tasks.4.type},${background_tasks.5.type},${background_tasks.6.type},${background_tasks.7.type},${background_tasks.8.type},${background_tasks.9.type}"
             },
             "timeout": 10
           }
