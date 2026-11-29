@@ -1,7 +1,7 @@
 {
   "name": "chad",
-  "version": "1.4.0",
-  "description": "C.H.A.D. shows your iPhone what each Claude Code session is doing and notifies you when it finishes or needs your input.",
+  "version": "1.4.1",
+  "description": "CHAD shows your iPhone what each Claude Code session is doing and notifies you when it finishes or needs your input.",
   "author": {
     "name": "takutoez"
   },

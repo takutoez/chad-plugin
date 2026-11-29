@@ -1,7 +1,7 @@
 {
   "name": "chad",
-  "version": "1.2.0",
-  "description": "C.H.A.D. shows your iPhone what each Codex session is doing and notifies you when it finishes or needs your input.",
+  "version": "1.2.1",
+  "description": "CHAD shows your iPhone what each Codex session is doing and notifies you when it finishes or needs your input.",
   "author": {
     "name": "Takt Mugruma",
     "url": "https://chadapp.link/en"
@@ -19,9 +19,9 @@
   "mcpServers": "./.mcp.json",
   "hooks": "./hooks/codex.json",
   "interface": {
-    "displayName": "C.H.A.D.",
+    "displayName": "CHAD",
     "shortDescription": "Session updates on your iPhone",
-    "longDescription": "C.H.A.D. shows your iPhone what each Codex session is doing, and sends a push notification when a task finishes or stops to wait for your answer. Requires the C.H.A.D. iPhone app; sign in with the same Apple ID.",
+    "longDescription": "CHAD shows your iPhone what each Codex session is doing, and sends a push notification when a task finishes or stops to wait for your answer. Requires the CHAD iPhone app; sign in with the same Apple ID.",
     "developerName": "Takt Mugruma",
     "category": "Productivity",
     "capabilities": [],

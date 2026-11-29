@@ -1,9 +1,9 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "chad",
-  "displayName": "C.H.A.D.",
+  "displayName": "CHAD",
   "description": "Shows your iPhone what each Antigravity session is doing, and sends a push notification when a task finishes or stops to wait for your answer.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "./assets/logo.png",
   "suggestedPrompts": [
     "Work on this task and notify my phone when you finish or need my input"

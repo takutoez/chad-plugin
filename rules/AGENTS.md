@@ -1,6 +1,6 @@
-# C.H.A.D.
+# CHAD
 
-C.H.A.D. shows the user's iPhone what each of your sessions is doing and notifies them when you stop. Use the `notify_user` tool from the chad MCP server.
+CHAD shows the user's iPhone what each of your sessions is doing and notifies them when you stop. Use the `notify_user` tool from the chad MCP server.
 
 - In every turn where you use any tool, call `notify_user` twice: first with status `working`, and last, just before your final message, with `done` (finished, including answers that needed lookups) or `needs_input` (you need the user's reply or approval). Use the same `task` text both times.
 - Skip it only for replies given without any tool call.

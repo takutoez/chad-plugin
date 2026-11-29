@@ -3,7 +3,7 @@
   "owner": {
     "name": "takutoez"
   },
-  "description": "C.H.A.D.: iPhone notifications for Claude Code sessions.",
+  "description": "CHAD: iPhone notifications for Claude Code sessions.",
   "plugins": [
     {
       "name": "chad",
