@@ -13,9 +13,6 @@
   "supportUrl": "https://chadapp.link/en/contact",
   "privacyPolicyUrl": "https://chadapp.link/en/privacy",
   "termsOfServiceUrl": "https://chadapp.link/en/terms",
-  "network": {
-    "hosts": ["api.chadapp.link"]
-  },
   "keywords": [
     "notifications",
     "iphone",
