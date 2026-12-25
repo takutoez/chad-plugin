@@ -6,7 +6,6 @@ This plugin connects your coding agent to the CHAD server (`https://api.chadapp.
 
 - **The agent itself** calls the `notify_user` tool at the start of a turn ("working") and at the end ("done" or "needs input"), with a short task name and summary.
 - **Hooks** (Claude Code and Codex) call the same tool when you send a prompt, when the agent stops, and when it waits for your permission. They fire even when the agent forgets to call the tool or is blocked on a permission prompt. When Claude Code stops only to wait for work it started in the background (subagents, shell commands), the stop hook updates your phone without a notification instead of marking the session done. A shell command counts as a wait only when the agent says it is waiting, so a dev server you leave running does not hold back the done notification. If the agent already reported done while background work is still running, the done notification gets a note saying so. Hooks send no conversation text, only the status, the agent's name, and the folder you are working in.
-- **Continue on your phone** (Claude Code). While [Remote Control](https://code.claude.com/docs/en/remote-control) is connected, a hook tells Claude the session's link (`https://claude.ai/code/session_…`) each time you send a prompt, and Claude passes it along with its updates. The app then shows an **Open** button with the Claude icon that opens the same session in the Claude app. Needs Claude Code 2.1.199 or later.
 
 Hooks use the same MCP connection as the agent, so the server knows which updates come from the same session. When both report the same moment, you get one notification, and the agent's task name and summary fill in the hook's update. The same repository works as a plugin for Claude Code, Codex, and Google Antigravity.
 
@@ -70,7 +69,6 @@ Hooks send no task name and none of what you or the agent wrote in the conversat
 - the session's ID, a random ID the agent gives each conversation, so updates from a resumed session (`claude --resume`) stay together in the app
 - when Claude Code waits for you or stops on an API error, the notice Claude Code itself shows, such as "Claude needs your permission to use Bash" or "API Error: Rate limit reached"
 - when Claude Code stops, the types of background work still running (such as `subagent` or `shell`), never their descriptions or commands
-- With Remote Control connected, a hook also gives Claude the session's `claude.ai/code` link, and Claude sends it so the app can reopen that session in the Claude app
 
 The server deletes each update once the app receives it. To remind you about updates you haven't opened and to keep the Lock Screen up to date, it keeps the task name and related details for up to about 24 hours. See the [Privacy Policy](https://chadapp.link/en/privacy) for details.
 
@@ -116,6 +114,5 @@ CHAD は、AI のコーディング（Claude Code・Codex・Antigravity）の各
 - フックが送るもの: 状態、AI の名前、作業フォルダのパス（サーバーは最後のフォルダ名だけを残します）、会話ごとの ID（AI アプリが付ける、でたらめな文字列。開き直した会話の知らせを、アプリで 1 つにまとめるため）。
 - Claude Code が許可を待つとき・API のエラーで止まったときは、Claude Code が画面に出す文言（「Claude needs your permission to use Bash」など）も送ります。
 - Claude Code が止まったときは、まだ裏で動いている作業の種類（`subagent`・`shell` など。説明やコマンドは送りません）も送ります。待つために止まっただけなら、完了の通知を出さないためです。
-- リモートコントロールが接続されているあいだは、そのセッションのリンク（`https://claude.ai/code/session_…`）も送ります。アプリの「開く」で、Claude アプリの同じセッションを開くためです（Claude Code 2.1.199 以降）。
 
 サーバーは、アプリが受け取った知らせを消します。まだ見ていない知らせのリマインドとロック画面の表示のため、作業名などは最大で 24 時間ほど残します。詳しくは[プライバシーポリシー](https://chadapp.link/privacy)をご覧ください。
