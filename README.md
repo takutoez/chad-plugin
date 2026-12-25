@@ -72,7 +72,7 @@ Hooks send no task name and none of what you or the agent wrote in the conversat
 - when Claude Code stops, the types of background work still running (such as `subagent` or `shell`), never their descriptions or commands
 - With Remote Control connected, a hook also gives Claude the session's `claude.ai/code` link, and Claude sends it so the app can reopen that session in the Claude app
 
-The server deletes each update once the app receives it. To remind you about updates you haven't opened and to keep the Lock Screen up to date, it keeps the task name and related details for up to about 24 hours. See the [Privacy Policy](https://chadapp.link/en/privacy) for details.
+The server deletes each update once the app receives it. If the app doesn't receive an update within 7 days, the server no longer delivers it and deletes it within 30 days. To remind you about updates you haven't opened and to keep the Lock Screen up to date, it keeps the task name and related details for up to about 24 hours. See the [Privacy Policy](https://chadapp.link/en/privacy) for details.
 
 ## Troubleshooting
 
@@ -118,4 +118,4 @@ CHAD は、AI のコーディング（Claude Code・Codex・Antigravity）の各
 - Claude Code が止まったときは、まだ裏で動いている作業の種類（`subagent`・`shell` など。説明やコマンドは送りません）も送ります。待つために止まっただけなら、完了の通知を出さないためです。
 - リモートコントロールが接続されているあいだは、そのセッションのリンク（`https://claude.ai/code/session_…`）も送ります。アプリの「開く」で、Claude アプリの同じセッションを開くためです（Claude Code 2.1.199 以降）。
 
-サーバーは、アプリが受け取った知らせを消します。まだ見ていない知らせのリマインドとロック画面の表示のため、作業名などは最大で 24 時間ほど残します。詳しくは[プライバシーポリシー](https://chadapp.link/privacy)をご覧ください。
+サーバーは、アプリが受け取った知らせを消します。アプリが 7 日のあいだ受け取らなかった知らせは、もう届けず、30 日以内に消します。まだ見ていない知らせのリマインドとロック画面の表示のため、作業名などは最大で 24 時間ほど残します。詳しくは[プライバシーポリシー](https://chadapp.link/privacy)をご覧ください。
