@@ -1,14 +1,21 @@
 {
   "name": "chad",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "CHAD shows your iPhone what each Claude Code session is doing and notifies you when it finishes or needs your input.",
   "author": {
-    "name": "takutoez"
+    "name": "Takt Mugruma"
   },
   "homepage": "https://chadapp.link/en",
   "repository": "https://github.com/takutoez/chad-plugin",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://chadapp.link/en/setup",
+  "supportUrl": "https://chadapp.link/en/contact",
   "privacyPolicyUrl": "https://chadapp.link/en/privacy",
+  "termsOfServiceUrl": "https://chadapp.link/en/terms",
+  "network": {
+    "hosts": ["api.chadapp.link"]
+  },
   "keywords": [
     "notifications",
     "iphone",
