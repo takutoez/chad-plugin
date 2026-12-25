@@ -32,7 +32,7 @@ Claude sends:
 
 The connection also carries a random session ID, so updates from the same session stay together in the app.
 
-The server deletes each update once the app receives it. To remind you about updates you haven't opened and to keep the Lock Screen up to date, it keeps the task name and related details for up to about 24 hours. See the [Privacy Policy](https://chadapp.link/en/privacy) for details.
+The server deletes each update once the app receives it. If the app doesn't receive an update within 7 days, the server no longer delivers it and deletes it within 30 days. To remind you about updates you haven't opened and to keep the Lock Screen up to date, it keeps the task name and related details for up to about 24 hours. See the [Privacy Policy](https://chadapp.link/en/privacy) for details.
 
 ## Troubleshooting
 
